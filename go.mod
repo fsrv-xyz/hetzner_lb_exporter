@@ -2,7 +2,7 @@ module github.com/fsrv-xyz/hetzner_lb_exporter
 
 go 1.26.10
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/alecthomas/kingpin/v2 v2.4.0
